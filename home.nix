@@ -1,6 +1,6 @@
 { inputs, outputs, lib, config, pkgs, ... }:
 let
-  USERNAME = "user";
+  USERNAME = "squall";
 in
 {
   imports = [
