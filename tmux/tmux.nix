@@ -51,8 +51,8 @@
       set -as terminal-overrides ',*:Setulc=\E[58::2::%p1%{65536}%/%d::%p1%{256}%/%{255}%&%d::%p1%{255}%&%d%;m'  # underscore colours - needs tmux-3.0
 
       # run the plugin script again, otherwise the status bar doesn't look right...
-      ### run-shell ${pkgs.tmuxPlugins.battery}/share/tmux-plugins/battery/battery.tmux
-      ### run-shell /nix/store/qf2kjkjj2nlix5r7s3ihpn72fpwak60p-tmuxplugin-pomodoro-git-f1b76b7/share/tmux-plugins/pomodoro/pomodoro.tmux
+      run-shell ${pkgs.tmuxPlugins.battery}/share/tmux-plugins/battery/battery.tmux
+      run-shell /nix/store/qf2kjkjj2nlix5r7s3ihpn72fpwak60p-tmuxplugin-pomodoro-git-f1b76b7/share/tmux-plugins/pomodoro/pomodoro.tmux
     '';
   };
 }
